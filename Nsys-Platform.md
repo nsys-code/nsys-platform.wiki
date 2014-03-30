@@ -11,7 +11,6 @@
 		&nbsp;&nbsp;
 	</div>
 <br />
-<br />
 <center>
 	<a href="http://doc.nsys.org/display/NSYS/Home" title="Nsys Platform" class="window" target="_new">
 		<img width="90%" src="http://www2.nsys.org/resources/images/nsys_logo_2004.jpg"/>
